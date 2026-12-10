@@ -1,0 +1,8 @@
+.env
+*.pem
+*.key
+*.csv
+*credentials*
+.terraform/
+*.tfstate
+*.tfstate.*
